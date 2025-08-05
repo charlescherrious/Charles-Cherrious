@@ -13,6 +13,6 @@ function countVowels(sentence) {
     
     return vowelCount;
 }
-let input = "Hello World";
+let input = "Hello Cherrious";
 let result = countVowels(input);
 console.log(`Number of vowels are: ${result}`);

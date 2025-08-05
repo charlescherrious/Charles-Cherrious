@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changing Background Color</title>
+</head>
+<body>
+    <h1>Watch the background change every 10 seconds!</h1>
+    
+    <script>
+        const colors = ["lightblue", "lightgreen", "lightpink", "lightyellow", "lavender"];
+        let currentIndex = 0;
+        
+        function changeColor() {
+            console.log("Changing color to:", colors[currentIndex]);
+            document.body.style.backgroundColor = colors[currentIndex];
+            currentIndex = (currentIndex + 1) % colors.length;
+        }
+        
+        changeColor(); 
+        setInterval(changeColor, 10000); 
+    </script>
+</body>
+</html>
