@@ -1,7 +1,7 @@
 let a = 10;
 let b = 20;
 let multiplication = a * b;
-console.log(multiplication);
+console.log(`the product is ${multiplication}`);
 
 let isRaining =  true;
 let hasUmbrella = false;
